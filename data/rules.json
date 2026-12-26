@@ -1,0 +1,15 @@
+{
+  "audio_formats": [
+    ".mp3", ".flac", ".wav", ".m4a",
+    ".ogg", ".opus", ".aac", ".wma",
+    ".aiff", ".alac"
+  ],
+  "website_tlds": [
+    "co.za", "com", "net", "org", "info", "biz",
+    "tv", "io", "me", "uk", "de", "fr", "ca", "co"
+  ],
+  "featuring_variants": [
+    "featuring", "feat.", "feat", "ft.", "ft"
+  ],
+  "featuring_replacement": "ft."
+}
